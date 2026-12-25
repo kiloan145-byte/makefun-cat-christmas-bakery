@@ -10,7 +10,8 @@ street, and the boss caught wide-eyed looking straight at the viewer.
 The artwork (generated with Muse Image 2) is embedded as base64 below, so
 the run needs nothing outside this repository. The bytes are JPEG, which
 the bounty gate accepts for /output/entry.png alongside PNG; JPEG keeps
-this detailed illustration far under the 1 MiB gate.
+this detailed illustration far under the 1 MiB gate. The embedded JPEG is
+313512 bytes at 1024x1024, validated by checked_image_bytes() before writing.
 """
 
 import base64
