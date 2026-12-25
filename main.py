@@ -3,7 +3,8 @@
 Writes the Muse Image 2 artwork (entry.jpg, 1024x1024 JPEG) to
 $MAKEFUN_OUTPUT_DIR/entry.png (default /output/entry.png), refusing
 anything the picture gate would reject: the bytes must be a whole JPEG
-or PNG and at most 1 MiB.
+or PNG and at most 1 MiB. The shipped JPEG is 272165 bytes at 1024x1024,
+validated by checked_image_bytes() before writing.
 """
 
 import os
